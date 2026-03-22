@@ -65,5 +65,5 @@ This repository highlights selected engineering work across:
 ## Contact
 
 - Email: kora.nathaniel@gmail.com  
-- LinkedIn: (add your link)  
-- GitHub: (this repo)
+- LinkedIn: https://www.linkedin.com/in/nathaniel-koranteng-57b314a4/  
+- GitHub: https://github.com/labsbykora
